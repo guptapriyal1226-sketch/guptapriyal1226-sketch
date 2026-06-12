@@ -5,8 +5,8 @@ Currently working on:
 - Customer Segmentation using Machine Learning
 - Inventory Demand Forecasting using XGBoost
 - AI-powered Analytics Assistants
--
-## Skills - 
+
+## Skills 
 - Python
 - SQL
 - Machine Learning
