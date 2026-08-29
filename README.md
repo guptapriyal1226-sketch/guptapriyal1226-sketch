@@ -18,7 +18,7 @@ Currently working on:
 
 ## Featured Projects 
 ### Customer Segmentation + AI Recommendations Machine learning-based customer segmentation with LLM-generated marketing recommendations. 
-### Inventory Demand Forecasting Demand forecasting using XGBoost with AI-generated inventory planning insights. 
+### Inventory Demand, Forecasting Demand forecasting using XGBoost with AI-generated inventory planning insights. 
 ### Business Analytics Dashboards Interactive dashboards for business decision-making. 
 
 ## Connect With Me 
